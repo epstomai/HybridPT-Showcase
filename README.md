@@ -52,3 +52,15 @@ Raster comparison / 光栅化对照：
 All screenshots were captured in real time in Unity. All rights reserved.
 
 所有截图均为 Unity 实机采集，保留所有权利。
+---
+
+## Optional External Add-ons / 可选外部扩展包
+
+Optional user-installed add-ons for **HybridPT** and **FrameScale** are published under [GitHub Releases](https://github.com/epstomai/HybridPT-Showcase/releases) (mirrored on [works.knia.top](https://works.knia.top)):
+
+| Add-on | Target | Release | Direct Download |
+| --- | --- | --- | --- |
+| **HybridPT NVIDIA NRD 4.18.0 Add-on** | HybridPT v1.10.0+ | [hybridpt-nrd-addon-v1.10.0](https://github.com/epstomai/HybridPT-Showcase/releases/tag/hybridpt-nrd-addon-v1.10.0) | [HybridPT-NRD-Addon-v1.10.0.zip](https://github.com/epstomai/HybridPT-Showcase/releases/download/hybridpt-nrd-addon-v1.10.0/HybridPT-NRD-Addon-v1.10.0.zip) |
+| **FrameScale NVIDIA DLSS 4.5 Backend Add-on** | FrameScale v2.3.0+ | [framescale-nvidia-addon-v2.3.0](https://github.com/epstomai/HybridPT-Showcase/releases/tag/framescale-nvidia-addon-v2.3.0) | [FrameScale-NVIDIA-DLSS-Addon-v2.3.0.zip](https://github.com/epstomai/HybridPT-Showcase/releases/download/framescale-nvidia-addon-v2.3.0/FrameScale-NVIDIA-DLSS-Addon-v2.3.0.zip) |
+
+> Core Asset Store packages do not bundle NVIDIA proprietary binaries. Install these optional add-ons via Unity Editor (`Tools > HybridPT > Install Optional NVIDIA NRD Add-on...` / `Tools > FrameScale > Install Optional NVIDIA DLSS Add-on...`).
